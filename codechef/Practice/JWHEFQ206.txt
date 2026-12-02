@@ -1,0 +1,8 @@
+// Problem: JWHEFQ206
+// Platform: codechef
+// Language: unknown
+// Verdict: Accepted
+// URL: https://www.codechef.com/learn/course/tiet-ucs301-dsa-c-2026/KJWHBF26/problems/JWHEFQ206
+// Solved on: 2026-12-02T21:06:26.748Z
+
+// source not captured automatically - copy it from the editor and use Manual Push
